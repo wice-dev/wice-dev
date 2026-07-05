@@ -1,4 +1,4 @@
-### Hi, I'm Imolorhe Oreoluwa 👋
+### Hi, I'm Imolorhe Ohiomoba 👋
 
 Full-stack developer based in Lagos, Nigeria, currently deepening my skills in networking and cybersecurity fundamentals.
 
